@@ -2,6 +2,7 @@ h1 {
     color: black;
     background-color: whitesmoke;
     text-align: start;
+    text-decoration: red underline;
 }
 
 p {
