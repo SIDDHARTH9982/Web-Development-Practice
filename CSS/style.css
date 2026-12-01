@@ -1,10 +1,14 @@
 h1 {
-    color:aqua;
+    color: black;
+    background-color: whitesmoke;
 }
+
 p {
-    color: aqua;
+    color: black;
+    background-color: whitesmoke;
 }
+
 button {
     background-color: whitesmoke;
-    color: aqua;
+    color: black;
 }
