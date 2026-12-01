@@ -1,14 +1,17 @@
 h1 {
     color: black;
     background-color: whitesmoke;
+    text-align: start;
 }
 
 p {
     color: black;
     background-color: whitesmoke;
+    text-align: center;
 }
 
 button {
     background-color: whitesmoke;
     color: black;
+    text-align: center;
 }
