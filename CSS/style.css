@@ -12,10 +12,12 @@ p {
     background-color: whitesmoke;
     text-align: center;
     line-height: 2.5;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 button {
     background-color: whitesmoke;
     color: black;
     text-align: center;
+    font-family: 'Courier New', Courier, monospace;
 }
