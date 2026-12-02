@@ -9,6 +9,7 @@ p {
     color: black;
     background-color: whitesmoke;
     text-align: center;
+    line-height: 2.5;
 }
 
 button {
