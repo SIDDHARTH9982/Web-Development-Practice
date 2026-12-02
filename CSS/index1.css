@@ -6,9 +6,7 @@ h1 {
     color: #B92B27;
 }
 
-h3 {
-    color: purple;
-}
+
 
 #login {
     background-color: white;
@@ -27,4 +25,18 @@ h3 {
 .answer {
     background-color: #B92B27;
     color: white;
+}
+
+.user a {
+    background-color: #B92B27;
+    color: white;
+}
+
+header nav a {
+    
+    color: #B92B27;
+}
+
+p + h3 {
+    color: #B92B27;
 }
