@@ -41,6 +41,13 @@ p + h3 {
 }
 
 div > input {
-    background-color: white;
-    color: #B92B27;
+    background-color: orange;
+}
+
+input[type="text"] {
+    color: black;
+}
+
+input[type="password"] {
+    color: black;
 }
