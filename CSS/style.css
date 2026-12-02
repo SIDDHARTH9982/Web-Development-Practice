@@ -1,8 +1,9 @@
 h1 {
     color: black;
     background-color: whitesmoke;
-    text-align: start;
-    text-decoration: red underline;
+    text-align: center;
+    text-decoration: red wavy underline;
+    letter-spacing: 4px;
 }
 
 p {
