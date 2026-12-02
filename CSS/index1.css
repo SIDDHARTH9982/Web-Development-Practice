@@ -57,6 +57,7 @@ button:hover {
     color: white;
 }
 
-h3:hover {
-    text-decoration: none;
+button:active {
+    background-color: #B92B27;
+    color: white;
 }
