@@ -5,4 +5,12 @@ div {
     padding: 10px;
 
     display: inline;
+
+}
+
+#div1 {
+    background-color: blue;
+    width: 200px;
+    height: 100px;
+    padding: 0.5em;
 }
