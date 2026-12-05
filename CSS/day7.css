@@ -10,8 +10,6 @@
 
 #div:hover {
     background-color: red;
-   
-    
-    transform: translate(10px,10px);
+    box-shadow: 2px 2px 10px rgba(255, 0, 0, 1);
     
 }
